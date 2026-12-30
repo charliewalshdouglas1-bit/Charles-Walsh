@@ -1,55 +1,95 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Charlie Walsh</title>
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<title>Charles Walsh</title>
+<meta name="description" content="Personal portfolio website for Charles Walsh, a computing and economics graduate of University College Cork looking for IT and marketing roles. Shows web apps, a usability study, a news site, a research paper and a playable browser game, with experience, education and contact details. Dark page with bold coral, cobalt and yellow blocks and a large portrait. Also called a CV site, resume page or developer portfolio.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Instrument+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#16131c;--ink:#f6f2ee;--soft:#bdb5c4;--red:#ff5a3c;--blue:#3444e0;--sun:#ffc933;--line:#3d3748}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;background:var(--bg)}
+body{margin:0;color-scheme:dark;background:var(--bg);color:var(--ink);font:17px/1.55 "Instrument Sans","Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:900;line-height:.98;margin:0;text-wrap:balance}
+h2{font-size:clamp(42px,6vw,72px)}h3{font-size:clamp(32px,3.8vw,46px)}
+p{margin:0;max-width:60ch}img{display:block;width:100%;height:auto}a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.in{max-width:1240px;margin:auto;padding:clamp(48px,7vw,96px) clamp(16px,4vw,48px)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(28px,5vw,72px);align-items:center}
+.t{display:grid;gap:16px}.row{display:flex;flex-wrap:wrap;gap:12px}.with{font-weight:700;font-size:15px}small{display:block;font-size:14px;margin-top:10px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:8px 20px;border:2px solid currentColor;background:none;color:inherit;font:700 16px/1.2 "Instrument Sans",sans-serif;text-decoration:none;cursor:pointer}
+.btn.f{background:var(--bg);border-color:var(--bg);color:var(--ink)}
+.red{background:var(--red);color:#16131c}.blue{background:var(--blue);color:#fff}.sun{background:var(--sun);color:#16131c}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
-
 <body>
-
-  <header>
-
-    <div class="menu">
-      <span>☰</span>
-      <span>Menu</span>
-    </div>
-
-    <div class="logo">
-      <img src="images/cwLogo.png" alt="Charlie Walsh logo">
-    </div>
-
-    <nav>
-      <a href="#">About</a>
-      <a href="#">Work</a>
-      <a href="#">CV</a>
-      <a href="#">Contact</a>
-      <a href="#results">Results</a>
-    </nav>
-
-  </header>
-
-
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.9fr);min-height:min(800px,94vh)}
+.say{display:flex;flex-direction:column;justify-content:space-between;gap:44px;padding:20px clamp(16px,4vw,48px) clamp(30px,4vw,56px) max(clamp(16px,4vw,48px),calc((100vw - 1240px)/2 + 48px))}
+nav{display:flex;flex-wrap:wrap;gap:0 24px}nav a{padding:10px 0;min-height:44px;font-weight:700;text-decoration:none}nav a:hover{text-decoration:underline}
+h1{font-size:clamp(84px,14.5vw,216px);line-height:.8;letter-spacing:-.015em}
+.say p{font-size:clamp(18px,1.7vw,22px);line-height:1.45;margin:28px 0;max-width:33em;font-weight:500}
+.me{height:100%;max-height:920px;object-fit:cover;object-position:52% 25%}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr);min-height:0}.me{height:auto;aspect-ratio:1/1.05;object-position:50% 28%}}
+</style>
+<header class="hero red">
+<div class="say"><nav aria-label="Main"><a href="#work">Work</a><a href="#play">Game</a><a href="#about">Experience</a><a href="#contact">Contact</a></nav>
+<div><h1>Charles Walsh</h1>
+<p>Computing and economics graduate from University College Cork, looking for a role in IT or marketing. I build web tools, test them with real users, and supervise a hotel front desk and bar.</p>
+<div class="row"><a class="btn f" href="#work">See my work</a><a class="btn" href="#contact">Get in touch</a></div></div></div>
+<img class="me" src="charlie.jpg" width="1100" height="1467" alt="Charles Walsh in a dark suit and blue tie, arms folded, smiling">
+</header>
 <main>
-
-  <section class="hero">
-
-    <div class="hero-content">
-      <p>Economics · Computing · AI</p>
-
-      <h1>Charlie Walsh</h1>
-
-      <a href="#work">Explore my work</a>
-    </div>
-
-  </section>
-
-
-  <section id="results">
-  </section>
-
+<style>.fit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(28px,5vw,72px)}.fit ul{margin:18px 0 0;padding:0;list-style:none}.fit li{padding:14px 0;border-top:1px solid var(--line)}.fit h2{font-size:clamp(36px,4.4vw,56px)}@media(max-width:700px){.fit{grid-template-columns:minmax(0,1fr)}}</style>
+<section class="in fit">
+<div><h2>What I bring to IT</h2><ul><li>Web apps in Python, Flask and JavaScript, with logins, roles and databases</li><li>Networking basics: TCP/IP, DNS and HTTP</li><li>Daily responsibility for Opera PMS, the system our hotel runs on</li></ul></div>
+<div><h2>What I bring to marketing</h2><ul><li>User research: planning tests, running them and acting on the results</li><li>Data analysis with Excel, Pandas and Stata, backed by an economics degree</li><li>Customer insight from working face to face with guests since 2024</li></ul></div>
+</section>
+<section id="work" class="blue"><div class="in two">
+<div class="t"><h3>Reception Diary</h3><p>A shared log for a hotel front desk. Staff record what happened on their shift, search past entries and mark each one open, follow-up or resolved, so the next person starts informed.</p><p>It has separate staff and admin roles, hashed passwords and an audit log of who did what.</p><p class="with">Python, Flask, SQLite</p></div>
+<div><img src="reception.png" width="1100" height="760" alt="Reception Diary app showing incidents with open, follow-up and resolved counts"><small>Shown with made-up entries.</small></div>
+</div></section>
+<style>.load{display:grid;gap:12px}.load h4{margin:0 0 4px;font-size:20px;line-height:1.3}.load div{display:flex;justify-content:space-between;align-items:center;height:92px;padding:0 18px;background:#fff;font-weight:700}.load b{font:900 58px/1 "Big Shoulders Display",Impact,sans-serif}.load .now{width:60%;background:#16131c;color:#fff}</style>
+<section class="sun"><div class="in two">
+<div class="t"><h3>Redesigning the TFI Go ticket app</h3><p>A UCC team project in usability. We redesigned the transport app as a Figma prototype, then tested it with five participants.</p><p>We added a bottom navigation bar, split ticket buying into clear steps and raised the colour contrast in line with WCAG accessibility guidelines.</p><p class="with">Figma, user testing, UEQ-S, PSSUQ, NASA-TLX</p><div class="row"><a class="btn f" href="https://www.linkedin.com/feed/update/urn:li:activity:7506364514045517824/">Read the report</a></div></div>
+<div class="load"><h4>The redesign took less mental effort to use (NASA-TLX workload, lower is better)</h4><div><span>Before</span><b>2.0</b></div><div class="now"><span>After</span><b>1.2</b></div></div>
+</div></section>
+<section><div class="in two">
+<div class="t"><h3>Ukraine news monitor</h3><p>One page that gathers Ukraine coverage from seven publishers, including the BBC, Reuters and Al Jazeera. It removes duplicate headlines, sorts stories by topic and lets you search them.</p><p>I built it with AI assistance. It needs no account and does no tracking.</p><p class="with">JavaScript, RSS feeds, GitHub Pages</p><div class="row"><a class="btn" href="https://charliewalshdouglas1-bit.github.io/Ukraine/">Open the live site</a><a class="btn" href="https://github.com/charliewalshdouglas1-bit/Ukraine">View the code</a></div></div>
+<img src="ukraine.png" style="border:1px solid var(--line)" width="1100" height="295" alt="Ukraine news monitor with search, source filter and topic buttons">
+</div></section>
+<section class="red"><div class="in two">
+<div class="t"><h3>Sentinel Command</h3><p>A disaster alert system. Registered users report incidents around the world, rate how severe they are and follow each one from open to closed.</p><p class="with">Python, Flask, SQLite, WTForms</p><div class="row"><a class="btn f" href="https://github.com/charliewalshdouglas1-bit/SentinelCommand">View the code</a></div></div>
+<div><img src="sentinel.png" width="1100" height="760" alt="Sentinel Command incident list with severity, status and reporter"><small>Shown with made-up incidents.</small></div>
+</div></section>
+<section class="in fit">
+<div class="t"><h3>Movie recommender</h3><p>My first GitHub project: an API that takes a film you like and asks Google’s Gemini model for five more.</p><p class="with">Python, FastAPI, Gemini API</p><p><a href="https://github.com/charliewalshdouglas1-bit/movie-recommender">View the code</a></p></div>
+<div class="t"><h3>AI and the future of warfare</h3><p>An 11-page paper on autonomous systems, data-driven logistics and the ethical and technical questions they raise.</p><p class="with">Research and writing</p><p><a href="https://www.linkedin.com/feed/update/urn:li:activity:7506336185607290880/">Read the paper</a></p></div>
+</section>
+<style>
+#game{display:block;width:100%;height:auto;background:#0a0a0a;touch-action:manipulation}
+.pad{display:none;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:12px}.pad button{height:60px;border:2px solid #fff;background:none;color:#fff;font:700 15px "Instrument Sans",sans-serif;touch-action:none;user-select:none;-webkit-user-select:none}.pad button:active{background:#fff;color:var(--blue)}
+@media(pointer:coarse){.pad{display:grid}}
+</style>
+<section id="play" class="blue"><div class="in two">
+<div class="t"><h2>Play Outbreak</h2><p>I wrote this game in plain JavaScript. You’re the health responder: walk into orange civilians to cure them and keep away from the red infected agents.</p><p>Cure 20 to win. You have three lives, and it gets faster as you go. Move with the arrow keys, or the buttons on a touch screen.</p><div class="row"><button class="btn f" id="start" type="button">Start game</button><button class="btn" id="pause" type="button">Pause or resume</button></div><p class="with">JavaScript, HTML canvas, Flask. <a href="https://github.com/charliewalshdouglas1-bit/Outbreak">View the code</a></p></div>
+<div><canvas id="game" width="800" height="600" tabindex="0" aria-label="Outbreak game. Use the arrow keys to move."></canvas><div class="pad" role="group" aria-label="Move"><button type="button" data-key="ArrowLeft">Left</button><button type="button" data-key="ArrowUp">Up</button><button type="button" data-key="ArrowDown">Down</button><button type="button" data-key="ArrowRight">Right</button></div></div>
+</div></section>
+<style>
+.cv{margin-top:36px}.cv article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:8px 32px;padding:26px 0;border-top:1px solid var(--line)}.cv h3{font-size:32px;margin-bottom:6px}.cv time{color:var(--sun);font-weight:700}.cv p+p{margin-top:8px;color:var(--soft)}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:26px 32px;margin:0;padding-top:30px;border-top:1px solid var(--line)}dt{font-weight:700;color:var(--sun)}dd{margin:4px 0 0}
+@media(max-width:700px){.cv article{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="about" class="in"><h2>Experience and education</h2><div class="cv">
+<article><time>April 2024 to present</time><div><h3>Reception and bar supervisor</h3><p>Blarney Woollen Mills Hotel, Best Western Signature Collection</p><p>I supervise up to six staff, oversee Opera PMS, payments and customer administration, and sort out problems for guests as they come up.</p></div></article>
+<article><time>2025 to 2026</time><div><h3>Higher Diploma in Applied Computing Technology</h3><p>University College Cork</p><p>Software development, databases, web technologies, UX design and networking.</p></div></article>
+<article><time>2022 to 2025</time><div><h3>BA (Hons) Economics and Computer Science</h3><p>University College Cork</p><p>Econometrics, financial strategy and mathematical economic analysis.</p></div></article>
+<dl><div><dt>Build</dt><dd>Python, JavaScript, SQL, HTML, CSS, Flask, FastAPI, REST APIs</dd></div><div><dt>Tools</dt><dd>Git, GitHub, VS Code, Jupyter Notebook</dd></div><div><dt>Analyse</dt><dd>Excel, Pandas, NumPy, Stata, econometrics</dd></div><div><dt>Design and test</dt><dd>Figma, usability testing, accessibility</dd></div><div><dt>Languages</dt><dd>English (fluent), French (basic)</dd></div><div><dt>Location</dt><dd>Cork, Ireland. Open to relocating. Full EU driving licence.</dd></div></dl>
+</div></section>
 </main>
-
-</body>
-</html>
+<style>#contact .in{display:grid;gap:24px}#contact h2{font-size:clamp(60px,10vw,150px);line-height:.85}.mail{font-size:clamp(17px,3vw,34px);font-weight:700;overflow-wrap:anywhere}</style>
+<footer id="contact" class="sun"><div class="in"><h2>Let’s talk</h2><a class="mail" href="mailto:charliewalshdouglas1@gmail.com">charliewalshdouglas1@gmail.com</a><div class="row"><a class="btn f" href="https://www.linkedin.com/in/charlie-walsh-45885924b/">LinkedIn</a><a class="btn" href="https://github.com/charliewalshdouglas1-bit">GitHub</a></div></div></footer>
+<script type="module" src="outbreak.js"></script>
+</body></html>
